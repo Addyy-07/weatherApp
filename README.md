@@ -16,7 +16,7 @@ A clean and responsive weather app that shows real-time weather data for any cit
 - [OpenWeatherMap API](https://openweathermap.org/api)
 
 ## 🚀 Live Demo
-[Click here to view](your-netlify-link-here)
+[Click here to view](https://addyy-07.github.io/weatherApp/)
 
 ## 📸 Preview
 ![Weather App Preview](preview.png)
